@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Kanishka1179/leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/Kanishka1179/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/Kanishka1179/leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
 ## Recursion
