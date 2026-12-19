@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Kanishka1179/leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0050-powx-n](https://github.com/Kanishka1179/leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
+| [2119-a-number-after-a-double-reversal](https://github.com/Kanishka1179/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
