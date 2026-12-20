@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kanishka1179/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/Kanishka1179/leetcode/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Kanishka1179/leetcode/tree/main/0014-longest-common-prefix/) | Easy |
+| [0043-multiply-strings](https://github.com/Kanishka1179/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0242-valid-anagram](https://github.com/Kanishka1179/leetcode/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/Kanishka1179/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka1179/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Kanishka1179/leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Kanishka1179/leetcode/tree/main/0009-palindrome-number/) | Easy |
+| [0043-multiply-strings](https://github.com/Kanishka1179/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [0050-powx-n](https://github.com/Kanishka1179/leetcode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/Kanishka1179/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
@@ -125,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0043-multiply-strings](https://github.com/Kanishka1179/leetcode/tree/main/0043-multiply-strings/) | Medium |
 | [1094-car-pooling](https://github.com/Kanishka1179/leetcode/tree/main/1094-car-pooling/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
