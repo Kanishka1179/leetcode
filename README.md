@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/Kanishka1179/leetcode/tree/main/0135-candy/) | Hard |
 | [0169-majority-element](https://github.com/Kanishka1179/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Kanishka1179/leetcode/tree/main/0217-contains-duplicate/) | Easy |
+| [0228-summary-ranges](https://github.com/Kanishka1179/leetcode/tree/main/0228-summary-ranges/) | Easy |
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/Kanishka1179/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0491-non-decreasing-subsequences](https://github.com/Kanishka1179/leetcode/tree/main/0491-non-decreasing-subsequences/) | Medium |
