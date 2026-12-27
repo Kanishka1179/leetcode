@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
 | [2119-a-number-after-a-double-reversal](https://github.com/Kanishka1179/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kanishka1179/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Kanishka1179/leetcode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Kanishka1179/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
