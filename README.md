@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/Kanishka1179/leetcode/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Kanishka1179/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [1143-longest-common-subsequence](https://github.com/Kanishka1179/leetcode/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1927-sum-game](https://github.com/Kanishka1179/leetcode/tree/main/1927-sum-game/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Kanishka1179/leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Kanishka1179/leetcode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
 | [2129-capitalize-the-title](https://github.com/Kanishka1179/leetcode/tree/main/2129-capitalize-the-title/) | Easy |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/Kanishka1179/leetcode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/Kanishka1179/leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0268-missing-number](https://github.com/Kanishka1179/leetcode/tree/main/0268-missing-number/) | Easy |
+| [1927-sum-game](https://github.com/Kanishka1179/leetcode/tree/main/1927-sum-game/) | Medium |
 | [2119-a-number-after-a-double-reversal](https://github.com/Kanishka1179/leetcode/tree/main/2119-a-number-after-a-double-reversal/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kanishka1179/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Kanishka1179/leetcode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0135-candy](https://github.com/Kanishka1179/leetcode/tree/main/0135-candy/) | Hard |
 | [1386-cinema-seat-allocation](https://github.com/Kanishka1179/leetcode/tree/main/1386-cinema-seat-allocation/) | Medium |
+| [1927-sum-game](https://github.com/Kanishka1179/leetcode/tree/main/1927-sum-game/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Kanishka1179/leetcode/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -263,4 +266,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kanishka1179/leetcode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1927-sum-game](https://github.com/Kanishka1179/leetcode/tree/main/1927-sum-game/) | Medium |
 <!---LeetCode Topics End-->
